@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TinkerHub Flythrough</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="pose-region">
+        <video id="webcam" autoplay playsinline muted></video>
+        <canvas id="pose-overlay"></canvas>
+        <div id="start-overlay">
+          <button id="start-button">Enable Camera &amp; Start</button>
+        </div>
+      </div>
+      <div id="game-region">
+        <canvas id="game-canvas"></canvas>
+        <div id="hud">
+          <span id="apple-count">🍎 0/12</span>
+        </div>
+        <div id="end-screen" class="hidden">
+          <div class="end-card">
+            <h1 id="end-title">You made it!</h1>
+            <button id="restart-button">Fly again</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
